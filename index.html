@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio Css</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div id="head" class="header">
+            <img src="imgs/788dd256-af76-417f-a90a-49894d81fc29.png" alt="Logo da Empresa">
+            <nav class="menu">
+                <ul class="menu_list">
+                    <li><a class="menu__item menu__item--active" href="#home">Home</a></li>
+                    <li><a class="menu__item" href="#sobre">Sobre</a></li>
+                    <li><a class="menu__item" href="#servicos">Serviços</a></li>
+                    <li><a class="menu__item" href="#depoimentos">Depoimentos</a></li>
+                    <li><a class="menu__item" href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="card_main" id="home">
+            <h1>Bem-vindo à Nossa Empresa</h1>
+            <p>Oferecemos os melhores serviços para você.</p>
+            <a class="button button--primary" href="#sobre">Sobre nós</a>
+        </section>
+
+        <section class="card_main" id="sobre">
+            <h2>Sobre nós</h2>
+            <p>Lorem ipsum</p>
+        </section>
+
+        <section class="card_main" id="servicos">
+            <h2>Servicos Prestados</h2>
+            <p>Estes Sao os servicos prestados pela nossa empresa :</p>
+            <div class="card_mini-item">UI/UX Design</div>
+            <div class="card_mini-item">Desenvolvimento Web</div>
+            <div class="card_mini-item">Programacao orientada a objetos</div>
+
+
+        </section>
+        <section class="card_main" id="depoimentos">
+            <h2>O que nossos clientes dizem</h2>
+            <p>Lorem ipsum</p>
+        </section>
+        <section class="form" id="contato">
+            <h2>Contato</h2>
+            <p>Entre em contato conosco:</p>
+            <form>
+                <label class="form__label" for="name">Nome:</label>
+                <input class="form__input" type="text" id="name" name="name" required>
+
+                <label class="form__label" for="email">Email:</label>
+                <input class="form__input" type="email" id="email" name="email" required>
+
+                <label class="form__label" for="message">Mensagem:</label>
+                <textarea class="form__input" id="message" name="message" required></textarea>
+
+                <button class="form__button" type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+</body>
+
+</html>
