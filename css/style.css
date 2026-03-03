@@ -1,0 +1,196 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.header {
+    background-color: #ff0000;
+    color: #fff;
+    padding: 0 1rem 1rem 4rem;
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+}
+
+.header img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.menu {
+    margin-left: auto;
+}
+
+.menu_list {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu__item {
+    padding: 0.5rem 1rem;
+    font-size: 20px;
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.88);
+    font-weight: bold;
+    border-radius: 10%;
+    transition: 0.3s;
+}
+
+.menu__item--active {
+    background: #000;
+    color: #fff;
+    transform: scale(1.1);
+}
+
+.card_main {
+    padding: 20px;
+    min-height: 80vh;
+    background-color: #f9f9f9;
+    margin-top: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+    font-family: Arial, sans-serif;
+}
+
+.card_main h1,
+.card_main h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+}
+
+.card_main p {
+    text-align: center;
+    width: 80%;
+    margin: 0 auto 2rem;
+    font-size: 1.2rem;
+}
+
+
+.card_mini-item {
+    width: 50%;
+    margin: 2rem auto 0;
+    padding: 3rem;
+    border-radius: 1rem;
+    background-color: #ff3636;
+    color: #fff;
+    text-align: center;
+    font-size: 1.2rem;
+    box-shadow: 0 0 1rem rgba(0,0,0,.1);
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    margin: 2rem auto 0;
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.button--primary {
+    background-color: #ff0000;
+    color: #fff;
+}
+
+.button--primary:hover {
+    background-color: #cc0000;
+}
+
+.form {
+    width: 70%;
+    margin: 3rem auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form h2,
+.form p {
+    text-align: center;
+}
+
+.form__label {
+    font-weight: bold;
+}
+
+.form__input {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 1rem;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.form__button {
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: #ff0000;
+    color: #fff;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.form__button:hover {
+    background-color: #d10000;
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .menu_list {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .button {
+        width: 50%;
+    }
+
+    .form {
+        width: 100%;
+    }
+
+    .card_mini-item {
+        width: 80%;
+    }
+}
+
+@media (max-width: 480px) {
+    .menu_list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu__item {
+        width: 100%;
+        text-align: center;
+    }
+
+    .button {
+        width: 100%;
+        font-size: 1rem;
+    }
+
+    .card_mini-item {
+        width: 95%;
+    }
+}
