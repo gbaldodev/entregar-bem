@@ -1,0 +1,75 @@
+@use 'mixins';
+@use 'variaveis';
+
+.header {
+  background-color: #ff0000;
+  color: #fff;
+  padding: 0 1rem 1rem 4rem;
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+}
+
+.header img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.menu {
+  margin-left: auto;
+}
+
+.menu_list {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.card_main {
+  padding: variaveis.$padding-padrao;
+  min-height: 80vh;
+  background-color: #f9f9f9;
+  margin-top: 100px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,.1);
+  font-family: Arial, sans-serif;
+}
+
+.card_main h1,
+.card_main h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: variaveis.$fontsize-titulo;
+}
+
+.card_main p {
+  text-align: center;
+  width: 80%;
+  margin: 0 auto 2rem;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .menu {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .menu_list {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .menu__item {
+    width: 100%;
+    text-align: center;
+  }
+}
